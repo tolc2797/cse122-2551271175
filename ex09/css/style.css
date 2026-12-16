@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;background:#E8EFF6;font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center;padding:30px 16px;color:#263238}
+.the-cv{width:860px;max-width:100%;display:grid;grid-template-columns:280px 1fr;border-radius:12px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.18);background:#FFFFFF}
+.cot-trai{background:linear-gradient(180deg,#1565C0,#0d3f7a);color:#FFFFFF;padding:28px 22px;text-align:center}
+.avatar{width:110px;height:110px;background:#FFFFFF;color:#1565C0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:bold;margin:0 auto 16px}
+.cot-trai h1{font-size:24px;margin:0 0 6px}
+.chuc-danh{margin:0 0 22px;opacity:.9}
+.lien-he{text-align:left;line-height:1.9;padding-left:18px;margin:0}
+.cot-phai{padding:26px 28px}
+.cot-phai h3{color:#1565C0;border-bottom:2px solid #e3ebf5;padding-bottom:6px;margin:20px 0 12px;font-size:18px}
+.cot-phai h3:first-child{margin-top:0}
+.cot-phai p{line-height:1.7;margin:0 0 6px}
+.ky-nang{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#E3F2FD;color:#1565C0;border:1px solid #90CAF9;border-radius:999px;padding:5px 14px;font-size:14px;font-weight:bold}
+.lien-ket a{color:#1565C0;text-decoration:none;font-weight:bold}
