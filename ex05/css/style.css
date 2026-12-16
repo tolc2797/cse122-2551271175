@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;background:#FFF0F3;font-family:Arial,Helvetica,sans-serif;color:#212121}
+.trang{width:860px;max-width:100%;margin:0 auto;padding:26px}
+.trang h1{color:#C2185B;font-size:26px;text-align:center;margin:0 0 22px}
+.bo-cuc-2-cot{display:grid;grid-template-columns:220px 1fr;gap:24px}
+.cot-trai img{width:100%;display:block}
+.nhan-muc{background:#FFC0CB;color:#000;font-weight:bold;display:inline-block;padding:4px 10px;font-size:16px;margin:10px 0 8px}
+.ds-vuong,.ds-tron{line-height:1.9;margin:0 0 14px;padding-left:22px}
+.ds-vuong{list-style-type:square}
+.ds-tron{list-style-type:circle}
+.ban-quyen{color:#0000EE;text-decoration:underline;text-align:center;margin-top:18px}
