@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;background:#F1F5E9;font-family:Arial,Helvetica,sans-serif;color:#263238}
+.trang{width:1020px;max-width:100%;margin:0 auto}
+.trang header{background:#2E7D32;text-align:center;padding:18px}
+.trang header h1{color:#FFEB3B;margin:0;font-size:27px}
+.dan-nhap{color:#1b5e20;font-style:italic;padding:14px 24px;border-bottom:1px solid #e0e6df;margin:0;text-align:center;line-height:1.7}
+.luoi-ky-quan{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 24px 28px}
+.the{background:#FFFFFF;border:1px solid #e0e6df;border-radius:8px;overflow:hidden}
+.the img{width:100%;height:150px;object-fit:cover;display:block;border-bottom:3px solid #2E7D32}
+.the h2{font-size:17px;color:#2E7D32;margin:12px 14px 8px}
+.the p{margin:0 14px 16px;line-height:1.65;text-align:justify}
