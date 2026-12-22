@@ -1,23 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="css/style.css">
-<title>Đăng ký tài khoản</title>
-</head>
-<body>
-<main class="khung-trang">
-<h1 class="tieu-de-trang">Đăng ký tài khoản</h1>
-<form class="the-dk" id="form-dang-ky" novalidate>
-<div class="truong"><label for="ho-ten">Họ và tên</label><input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên"><div class="tb" id="tb-ho-ten"></div></div>
-<div class="truong"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Ví dụ: an.nv@tlu.edu.vn"><div class="tb" id="tb-email"></div></div>
-<div class="truong"><label for="mat-khau">Mật khẩu</label><input type="password" id="mat-khau" name="mat-khau" placeholder="Ít nhất 6 ký tự"><div class="tb" id="tb-mat-khau"></div></div>
-<div class="truong"><label for="xac-nhan">Xác nhận mật khẩu</label><input type="password" id="xac-nhan" name="xac-nhan" placeholder="Nhập lại mật khẩu"><div class="tb" id="tb-xac-nhan"></div></div>
-<div class="tb thanh-cong" id="tb-thanh-cong"></div>
-<button type="submit" class="nut-dang-ky">Đăng ký</button>
-</form>
-</main>
-<script src="js/script.js"></script>
-</body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/style.css" />
+        <title>Đăng ký tài khoản</title>
+    </head>
+    <body>
+        <main class="khung-trang">
+            <h1 class="tieu-de-trang">Đăng ký tài khoản</h1>
+            <form class="the-dk" id="form-dang-ky" novalidate>
+                <div class="truong">
+                    <label for="ho-ten">Họ và tên</label
+                    ><input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên" />
+                    <div class="tb" id="tb-ho-ten"></div>
+                </div>
+                <div class="truong">
+                    <label for="email">Email</label
+                    ><input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Ví dụ: an.nv@tlu.edu.vn"
+                    />
+                    <div class="tb" id="tb-email"></div>
+                </div>
+                <div class="truong">
+                    <label for="mat-khau">Mật khẩu</label
+                    ><input
+                        type="password"
+                        id="mat-khau"
+                        name="mat-khau"
+                        placeholder="Ít nhất 6 ký tự"
+                    />
+                    <div class="tb" id="tb-mat-khau"></div>
+                </div>
+                <div class="truong">
+                    <label for="xac-nhan">Xác nhận mật khẩu</label
+                    ><input
+                        type="password"
+                        id="xac-nhan"
+                        name="xac-nhan"
+                        placeholder="Nhập lại mật khẩu"
+                    />
+                    <div class="tb" id="tb-xac-nhan"></div>
+                </div>
+                <div class="tb thanh-cong" id="tb-thanh-cong"></div>
+                <button type="submit" class="nut-dang-ky">Đăng ký</button>
+            </form>
+        </main>
+        <script src="js/script.js"></script>
+    </body>
 </html>

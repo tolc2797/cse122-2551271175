@@ -1,14 +1,75 @@
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#1F2937;font-family:Arial,Helvetica,sans-serif;display:flex;justify-content:center;align-items:center;padding:24px 14px}
-.may-tinh{width:320px;max-width:100%;background:#111827;border-radius:16px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,0.5)}
-.man-hinh{background:#022c22;border-radius:10px;padding:14px 16px;text-align:right;margin-bottom:14px;font-family:"Courier New",monospace}
-.phep-tinh{color:#4ade80;min-height:22px;font-size:16px;word-break:break-all}
-.ket-qua{color:#4ade80;font-size:34px;font-weight:bold;word-break:break-all}
-.ban-phim{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.nut{border:none;border-radius:8px;padding:15px 0;font-size:18px;font-weight:bold;cursor:pointer;background:#25313f;color:#FFFFFF}
-.nut:hover{filter:brightness(1.2)}
-.nut.so{background:#25313f}
-.nut.phep{background:#0d6efd}
-.nut.huy{background:#dc2626}
-.nut.bang{background:#16a34a;grid-column:span 4}
-.nut-0{grid-column:span 2}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 14px;
+}
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background: #111827;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+.man-hinh {
+    background: #022c22;
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: right;
+    margin-bottom: 14px;
+    font-family: 'Courier New', monospace;
+}
+.phep-tinh {
+    color: #4ade80;
+    min-height: 22px;
+    font-size: 16px;
+    word-break: break-all;
+}
+.ket-qua {
+    color: #4ade80;
+    font-size: 34px;
+    font-weight: bold;
+    word-break: break-all;
+}
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.nut {
+    border: none;
+    border-radius: 8px;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #25313f;
+    color: #ffffff;
+}
+.nut:hover {
+    filter: brightness(1.2);
+}
+.nut.so {
+    background: #25313f;
+}
+.nut.phep {
+    background: #0d6efd;
+}
+.nut.huy {
+    background: #dc2626;
+}
+.nut.bang {
+    background: #16a34a;
+    grid-column: span 4;
+}
+.nut-0 {
+    grid-column: span 2;
+}

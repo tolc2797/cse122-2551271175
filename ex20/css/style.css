@@ -1,23 +1,105 @@
-*{box-sizing:border-box}
-body{margin:0;background:#11161A;font-family:Arial,Helvetica,sans-serif}
-.phong-lab{width:860px;max-width:100%;margin:0 auto;padding:26px 18px 34px}
-.khung-anh{background:#1c2226;border-radius:12px;padding:26px;text-align:center}
-.anh-hien-thi{max-width:100%;width:520px;height:360px;object-fit:cover;border-radius:8px;transition:filter .5s ease, transform .5s ease, opacity .5s ease}
-.chu-nghe-thuat{font-style:italic;font-size:30px;margin:16px 0 4px;background:linear-gradient(90deg,#8A6D1D,#F6E27A,#B8860B,#FFEC8B);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.thanh-nut{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
-.thanh-nut button{background:#263238;color:#FFFFFF;border:1px solid #455A64;border-radius:7px;padding:9px 15px;font:inherit;font-weight:bold;cursor:pointer}
-.thanh-nut button:hover{background:#37474F}
-.thanh-nut button.dang-chon{background:#0d6efd;border-color:#0d6efd}
-.fx-gray{filter:grayscale(1)}
-.fx-xray{filter:invert(1) grayscale(1) contrast(1.25)}
-.fx-invert{filter:invert(1)}
-.fx-fliph{transform:scaleX(-1)}
-.fx-flipv{transform:scaleY(-1)}
-.fx-glow{filter:drop-shadow(0 0 14px #FFD54F) drop-shadow(0 0 30px rgba(255,183,77,.8))}
-.fx-shadow{filter:drop-shadow(8px 8px 6px rgba(0,0,0,.65))}
-.fx-boldshadow{filter:drop-shadow(13px 13px 2px rgba(0,0,0,.85))}
-.fx-dropshadow{filter:drop-shadow(6px 6px 12px #78909C)}
-.fx-blur{filter:blur(4px)}
-.fx-wave{filter:url(#song)}
-.fx-mask{-webkit-mask-image:radial-gradient(circle,#000 52%,transparent 76%);mask-image:radial-gradient(circle,#000 52%,transparent 76%)}
-.fx-alpha{opacity:.35}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #11161a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.phong-lab {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 26px 18px 34px;
+}
+.khung-anh {
+    background: #1c2226;
+    border-radius: 12px;
+    padding: 26px;
+    text-align: center;
+}
+.anh-hien-thi {
+    max-width: 100%;
+    width: 520px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition:
+        filter 0.5s ease,
+        transform 0.5s ease,
+        opacity 0.5s ease;
+}
+.chu-nghe-thuat {
+    font-style: italic;
+    font-size: 30px;
+    margin: 16px 0 4px;
+    background: linear-gradient(90deg, #8a6d1d, #f6e27a, #b8860b, #ffec8b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.thanh-nut button {
+    background: #263238;
+    color: #ffffff;
+    border: 1px solid #455a64;
+    border-radius: 7px;
+    padding: 9px 15px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.thanh-nut button:hover {
+    background: #37474f;
+}
+.thanh-nut button.dang-chon {
+    background: #0d6efd;
+    border-color: #0d6efd;
+}
+.fx-gray {
+    filter: grayscale(1);
+}
+.fx-xray {
+    filter: invert(1) grayscale(1) contrast(1.25);
+}
+.fx-invert {
+    filter: invert(1);
+}
+.fx-fliph {
+    transform: scaleX(-1);
+}
+.fx-flipv {
+    transform: scaleY(-1);
+}
+.fx-glow {
+    filter: drop-shadow(0 0 14px #ffd54f) drop-shadow(0 0 30px rgba(255, 183, 77, 0.8));
+}
+.fx-shadow {
+    filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.65));
+}
+.fx-boldshadow {
+    filter: drop-shadow(13px 13px 2px rgba(0, 0, 0, 0.85));
+}
+.fx-dropshadow {
+    filter: drop-shadow(6px 6px 12px #78909c);
+}
+.fx-blur {
+    filter: blur(4px);
+}
+.fx-wave {
+    filter: url(#song);
+}
+.fx-mask {
+    -webkit-mask-image: radial-gradient(circle, #000 52%, transparent 76%);
+    mask-image: radial-gradient(circle, #000 52%, transparent 76%);
+}
+.fx-alpha {
+    opacity: 0.35;
+}
