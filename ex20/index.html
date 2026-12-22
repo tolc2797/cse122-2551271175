@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<title>Phòng thí nghiệm hiệu ứng ảnh</title>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<filter id="song"><feTurbulence type="fractalNoise" baseFrequency="0.01 0.08" numOctaves="2" result="nhieu"/><feDisplacementMap in="SourceGraphic" in2="nhieu" scale="18"/></filter>
+</defs>
+</svg>
+<main class="phong-lab">
+<div class="khung-anh">
+<img id="anh-hieu-ung" class="anh-hien-thi fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+<p class="chu-nghe-thuat">Special For You</p>
+</div>
+<div class="thanh-nut">
+<button type="button" class="dang-chon" data-hieu-ung="fx-gray">Gray</button><button type="button" data-hieu-ung="fx-xray">Xray</button><button type="button" data-hieu-ung="fx-invert">Invert</button><button type="button" data-hieu-ung="fx-fliph">FlipH</button><button type="button" data-hieu-ung="fx-flipv">FlipV</button><button type="button" data-hieu-ung="fx-glow">Glow</button><button type="button" data-hieu-ung="fx-shadow">Shadow</button><button type="button" data-hieu-ung="fx-boldshadow">Bold Shadow</button><button type="button" data-hieu-ung="fx-dropshadow">DropShadow</button><button type="button" data-hieu-ung="fx-blur">Blur</button><button type="button" data-hieu-ung="fx-wave">Wave</button><button type="button" data-hieu-ung="fx-mask">Mask</button><button type="button" data-hieu-ung="fx-alpha">Alpha</button>
+</div>
+</main>
+<script>
+
+var anh = document.getElementById('anh-hieu-ung');
+var cacNut = document.querySelectorAll('.thanh-nut button');
+cacNut.forEach(function (nut) {
+  nut.addEventListener('click', function () {
+    cacNut.forEach(function (n) { n.classList.remove('dang-chon'); });
+    nut.classList.add('dang-chon');
+    anh.className = 'anh-hien-thi ' + nut.dataset.hieuUng;
+  });
+});
+
+</script>
+</body>
+</html>
